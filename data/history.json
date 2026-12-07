@@ -176,5 +176,72 @@
   "changed": [
    "segment rates"
   ]
+ },
+ {
+  "date": "2026-12-07T22:12:22+00:00",
+  "data_through": "2026-11-20T02:04:00",
+  "crashes": 234108,
+  "cells": 9633,
+  "forward": {
+   "n": 1304,
+   "hits": 760,
+   "capture": 0.5828220858895705,
+   "ci": [
+    0.5559,
+    0.6093
+   ]
+  },
+  "new_crashes_note": "crashes dated after the previous grid's data cutoff (2026-10-09)",
+  "backtest": 0.5876,
+  "backtest_detail": {
+   "train_until": 2024,
+   "test_crashes": 21407,
+   "capture10": 0.5876
+  },
+  "route": {
+   "model": "exposure",
+   "primary_metric": "pv",
+   "trips": 200,
+   "cases": 600,
+   "held_out_crashes": 33472,
+   "pair_concordance": 0.8339,
+   "pair_concordance_crash_count": 0.3869,
+   "rank_corr": 0.7432,
+   "profiles": {
+    "elderly": {
+     "changed_share": 0.33,
+     "minutes_added": 0.5804,
+     "held_change_pct": -0.575,
+     "pv_change_pct": -25.009,
+     "primary_change_pct": -25.009,
+     "ksi_change_pct": -1.456
+    },
+    "sensitive_passenger": {
+     "changed_share": 0.285,
+     "minutes_added": 0.5131,
+     "held_change_pct": 0.38,
+     "pv_change_pct": -24.494,
+     "primary_change_pct": -24.494,
+     "ksi_change_pct": -0.199
+    },
+    "teen": {
+     "changed_share": 0.25,
+     "minutes_added": 0.4037,
+     "held_change_pct": -0.583,
+     "pv_change_pct": -22.269,
+     "primary_change_pct": -22.269,
+     "ksi_change_pct": -1.735
+    }
+   }
+  },
+  "tests": "95 passed, 1 warning in 4.59s",
+  "similarity": 0.998098023666077,
+  "status": "accepted",
+  "changed": [
+   "risk grid",
+   "signals",
+   "segment rates",
+   "profile ratios"
+  ]
  }
 ]

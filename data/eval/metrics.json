@@ -3,34 +3,34 @@
   "primary_metric": "pv",
   "trips": 200,
   "cases": 600,
-  "held_out_crashes": 32182,
-  "pair_concordance": 0.8209,
-  "pair_concordance_crash_count": 0.3844,
-  "rank_corr": 0.7186,
+  "held_out_crashes": 33472,
+  "pair_concordance": 0.8339,
+  "pair_concordance_crash_count": 0.3869,
+  "rank_corr": 0.7432,
   "profiles": {
     "elderly": {
-      "changed_share": 0.32,
-      "minutes_added": 0.5606,
-      "held_change_pct": -0.762,
-      "pv_change_pct": -24.44,
-      "primary_change_pct": -24.44,
-      "ksi_change_pct": -1.587
+      "changed_share": 0.33,
+      "minutes_added": 0.5804,
+      "held_change_pct": -0.575,
+      "pv_change_pct": -25.009,
+      "primary_change_pct": -25.009,
+      "ksi_change_pct": -1.456
     },
     "sensitive_passenger": {
-      "changed_share": 0.28,
-      "minutes_added": 0.482,
-      "held_change_pct": 0.173,
-      "pv_change_pct": -22.896,
-      "primary_change_pct": -22.896,
-      "ksi_change_pct": -0.824
+      "changed_share": 0.285,
+      "minutes_added": 0.5131,
+      "held_change_pct": 0.38,
+      "pv_change_pct": -24.494,
+      "primary_change_pct": -24.494,
+      "ksi_change_pct": -0.199
     },
     "teen": {
-      "changed_share": 0.24,
-      "minutes_added": 0.3735,
-      "held_change_pct": -0.775,
-      "pv_change_pct": -20.94,
-      "primary_change_pct": -20.94,
-      "ksi_change_pct": -2.164
+      "changed_share": 0.25,
+      "minutes_added": 0.4037,
+      "held_change_pct": -0.583,
+      "pv_change_pct": -22.269,
+      "primary_change_pct": -22.269,
+      "ksi_change_pct": -1.735
     }
   }
 }
